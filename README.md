@@ -1,21 +1,40 @@
 ﻿# AplicativoFinanceiro_Santander
 
-Este repositório contém o projeto "AplicativoFinanceiro_Santander" — um aplicativo financeiro para fins de estudo e demonstração.
+Este repositório contém o projeto "AplicativoFinanceiro_Santander" - um aplicativo financeiro para fins de estudo e demonstração.
 
 ## Descrição
 
 - Versão inicial do projeto com arquivos-base.
 
-## Como executar
+## Guia rápido de execução
 
-1. Abra o projeto na sua IDE preferida.
-2. Siga as instruções específicas do projeto para instalar dependências (por exemplo, `npm install`, `pip install -r requirements.txt`, etc.), se houver.
-3. Execute o comando de inicialização conforme o stack do projeto.
+### Pré-requisitos
+- Instale dependências conforme o stack do projeto (Node, Python, Java, etc.).
+- Tenha o Git instalado (já configurado neste repositório).
+
+### Exemplos
+- Node.js (se aplicável):
+
+```bash
+npm install
+npm start
+```
+
+- Python (se aplicável):
+
+```bash
+python -m venv venv
+venv\Scripts\activate   # Windows
+pip install -r requirements.txt
+python main.py
+```
+
+> Ajuste os comandos acima conforme a tecnologia usada no projeto.
 
 ## Contribuições
 
-- Sinta-se à vontade para abrir issues ou pull requests com melhorias.
+- Abra issues ou pull requests com melhorias.
 
 ## Licença
 
-- Consulte o arquivo de licença do projeto ou adicione uma conforme necessário.
+- Este projeto está licenciado sob a licença MIT — consulte o arquivo `LICENSE`.
